@@ -1,17 +1,17 @@
 import { Outlet } from "react-router";
+import Navbar from "../../components/Navbar/Navbar";
+import Footer from "../../components/Footer/Footer";
 
 const MainLayout = () => {
   return (
     <>
-      <header>
-        <h2>My Website</h2>
-      </header>
+      <Navbar/>
 
       <main>
         <Outlet />
       </main>
 
-      <footer>© 2026</footer>
+      <Footer/>
     </>
   );
 };
