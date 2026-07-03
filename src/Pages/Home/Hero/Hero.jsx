@@ -1,5 +1,5 @@
 import React from 'react'
-import heroImage from '../../../images/Munna-profile-photo.png'
+import heroImage from '../../../images/profile4.png'
 // bg-[#11161B]
 const Hero = () => {
   return (
@@ -17,7 +17,7 @@ const Hero = () => {
           
           {/* Name with Leading Coral Accent Line */}
           <div className="flex items-center space-x-4">
-            <div className="h-[2px] w-12 md:w-20 bg-[#F66F55] mt-2"></div>
+            <div className="h-0.5 w-12 md:w-20 bg-[#F66F55] mt-2"></div>
             <h1 className="text-3xl md:text-4xl font-medium text-gray-300 tracking-wide">
               I'm <span className="text-white font-semibold">Mosharrof Hosen Munna</span>
             </h1>
