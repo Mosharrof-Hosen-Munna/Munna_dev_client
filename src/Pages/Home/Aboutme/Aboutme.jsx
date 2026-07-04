@@ -23,7 +23,7 @@ const Aboutme = () => {
           {/* Subheading Badge Layout */}
           <div className="flex items-center space-x-2 text-[#F66F55]">
             <span className="w-2 h-2 rounded-full bg-[#F66F55] animate-pulse"></span>
-            <span className="text-sm font-semibold tracking-wider uppercase">About Me</span>
+            <span className="text-lg font-semibold tracking-wider uppercase">About Me</span>
           </div>
 
           {/* Core Value Statement Heading */}
@@ -32,7 +32,7 @@ const Aboutme = () => {
           </h2>
 
           {/* Descriptive Text Paragraph */}
-          <p className="text-gray-400 text-sm sm:text-base leading-relaxed font-light">
+          <p className="text-gray-400 text-sm font-semibold sm:text-base leading-relaxed font-light">
             Full-Stack Web Developer with 4+ years of hands-on experience in JavaScript and the MERN stack. Experienced in building scalable web applications using React.js, Node.js, Express.js, and MongoDB, PostgreSQL. Strong foundation in REST APIs, authentication, and responsive UI development, with a passion for writing clean, maintainable code and continuously learning new technologies.
           </p>
 

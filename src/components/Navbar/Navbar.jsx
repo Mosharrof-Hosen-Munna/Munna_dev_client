@@ -2,19 +2,19 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <nav className="w-full bg-[#11161B]  text-white px-6 py-4 flex items-center justify-between font-sans">
+    <nav className="w-full bg-[#11161B]  fixed top-0 left-0 z-50 text-white px-6 py-4 flex items-center justify-between font-sans">
       {/* LEFT: Logo Area */}
       <div className="flex items-center space-x-3 cursor-pointer select-none">
         {/* Gradient Icon */}
-        <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#122A25] to-[#091E1A] border border-gray-800/40 flex items-center justify-center relative shadow-inner overflow-hidden group">
+        <div className="w-10 h-10 rounded-xl bg-linear-to-tr from-[#122A25] to-[#091E1A] border border-gray-800/40 flex items-center justify-center relative shadow-inner overflow-hidden group">
           {/* Left upward pillar */}
-          <div className="absolute left-2.5 bottom-2.5 w-1.5 h-5 bg-gradient-to-t from-[#60EFFF] to-[#B2FF86] rounded-full transform -skew-x-12"></div>
+          <div className="absolute left-2.5 bottom-2.5 w-1.5 h-5 bg-linear-to-t from-[#60EFFF] to-[#B2FF86] rounded-full transform -skew-x-12"></div>
 
           {/* Middle dipping chevron forming the M */}
           <div className="absolute left-1/2 top-3 w-1.5 h-3.5 bg-[#EFFF86] rounded-full transform -translate-x-1/2 rotate-45 origin-top-left"></div>
 
           {/* Right upward pillar */}
-          <div className="absolute right-2.5 bottom-2.5 w-1.5 h-5 bg-gradient-to-t from-[#B2FF86] to-[#EFFF86] rounded-full transform skew-x-12"></div>
+          <div className="absolute right-2.5 bottom-2.5 w-1.5 h-5 bg-linear-to-t from-[#B2FF86] to-[#EFFF86] rounded-full transform skew-x-12"></div>
 
           {/* Ambient backing glow */}
           <div className="absolute inset-0 bg-radial from-[#60EFFF]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
