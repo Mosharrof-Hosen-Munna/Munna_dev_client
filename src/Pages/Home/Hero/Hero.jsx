@@ -1,6 +1,7 @@
 import React from "react";
 import heroImage from "../../../images/profile4.png";
 import HeroImage from "./HeroImage";
+import { Link } from "react-router";
 // bg-[#11161B]
 const Hero = () => {
   return (
@@ -33,10 +34,10 @@ const Hero = () => {
 
           {/* Call to Actions */}
           <div className="flex flex-wrap gap-4 pt-2">
-            <button className="bg-[#F66F55] hover:bg-[#e05b41] text-white px-8 py-3 font-semibold rounded-sm transition-colors duration-200">
+            <Link to='https://github.com/Mosharrof-Hosen-Munna' target="_blank" className="bg-[#F66F55] hover:bg-[#e05b41] text-white px-8 py-3 font-semibold rounded-sm transition-colors duration-200">
               Github
-            </button>
-            <button className="border-2 border-[#F66F55] text-white hover:bg-[#F66F55]/10 px-8 py-3 font-semibold rounded-sm transition-colors duration-200">
+            </Link>
+            <button className="border-2 border-[#F66F55] text-white hover:bg-[#F66F55]/10 px-8 py-3 font-semibold cursor-pointer rounded-sm transition-colors duration-200">
               My resume
             </button>
           </div>

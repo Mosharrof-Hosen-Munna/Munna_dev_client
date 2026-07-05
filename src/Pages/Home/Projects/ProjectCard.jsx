@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router';
 
 const ProjectCard = ({ title, tags, bullets, githubUrl, projectUrl, imageUrl, isReversed }) => {
   return (
@@ -26,12 +27,12 @@ const ProjectCard = ({ title, tags, bullets, githubUrl, projectUrl, imageUrl, is
 
         {/* Action Call to Actions */}
         <div className="flex items-center space-x-6 pt-2">
-          <a 
-            href={githubUrl} 
+          <Link 
+            to={githubUrl} 
             className="bg-[#F66F55] hover:bg-[#e05b41] text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors duration-200 shadow-md shadow-[#F66F55]/10"
           >
             View Github
-          </a>
+          </Link>
           <a 
             href={projectUrl} 
             className="inline-flex items-center space-x-1.5 text-white hover:text-[#F66F55] text-sm font-semibold transition-colors duration-200 group"

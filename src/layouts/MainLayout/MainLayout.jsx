@@ -7,7 +7,7 @@ const MainLayout = () => {
     <>
       <Navbar/>
 
-      <main>
+      <main >
         <Outlet />
       </main>
 

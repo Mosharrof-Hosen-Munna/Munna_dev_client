@@ -71,14 +71,14 @@ const Skills = () => {
           </p>
         </div>
 
-        <div className="bg-[#151C22] border border-gray-800/60 p-1.5 rounded-full flex flex-wrap items-center justify-center gap-1 max-w-full overflow-x-auto shadow-inner no-scrollbar">
+        <div className="bg-[#151C22] border  border-gray-800/60 p-1.5 rounded-full flex flex-wrap items-center justify-center gap-1 max-w-full overflow-x-auto shadow-inner no-scrollbar">
           {categories.map((category) => {
             const isActive = activeCategory === category;
             return (
               <button
                 key={category}
                 onClick={() => setActiveCategory(category)}
-                className={`text-[10px] sm:text-xs font-bold tracking-wider px-4 sm:px-6 py-2.5 rounded-full transition-all duration-300 whitespace-nowrap outline-none ${
+                className={`text-[10px] sm:text-xs cursor-pointer  font-bold tracking-wider px-4 sm:px-6 py-2.5 rounded-full transition-all duration-300 whitespace-nowrap outline-none ${
                   isActive
                     ? "bg-[#F66F55] text-white shadow-lg shadow-[#F66F55]/20 scale-105"
                     : "text-gray-400 hover:text-white"
